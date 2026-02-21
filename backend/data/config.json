@@ -1,0 +1,10 @@
+{
+  "company_name": "Acme Corp",
+  "founded_date": "2023-01-01",
+  "current_cash": 1250000,
+  "monthly_revenue": 45000,
+  "growth_assumption_pct": 5.0,
+  "headcount": 12,
+  "fiscal_year_start_month": 1,
+  "cash_source": "manual"
+}
